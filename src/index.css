@@ -1,0 +1,66 @@
+/* COLUMN */
+.col{
+  padding-top: 30px;
+} 
+/* TITLE DESIGNS */
+.homepage-title-text-center {
+  padding-top: 30px;
+  font-size: 35px;
+  text-align: center;
+  font-weight: bold; 
+}
+.chat-title-text-center {
+  padding-top: 30px;
+  font-size: 35px;
+  text-align: left;
+  font-weight: bold; 
+}
+
+/* NAVBAR DESIGNS */
+.header-navigation{
+  font-size: 18px;
+  text-align: center;
+}
+
+/* HISTORY HEADER DESIGNS */
+.history-header-container{
+  display: flex;
+  justify-content: space-between;
+  margin-right: 10px;;
+}
+.history-header-2{
+  display: flex;
+  margin-right: 10px;;
+}
+.history-new-chat-text{
+  padding-left: 10px;;
+}
+.history-header-3{
+  display: flex;
+  margin-right: 10px;;
+}
+.history-header-4{
+  display: flex;
+  height: 40em;
+}
+
+.header-navigation .navbar-brand,
+.header-navigation .nav-link {
+  padding-top: 20px; 
+  padding-bottom: 20px; 
+}
+.container-date{
+  padding-top: 30px;
+}
+.container-fields{
+  padding-top: 20px;
+}
+.fields{
+  padding-top: 20px;
+}
+.form-label{
+  font-weight: bold;
+}
+
+/* CHAT DESIGNS */
+
